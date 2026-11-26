@@ -1,0 +1,9 @@
+picoCTF 2019 / Bases
+
+题面整理文件，由教师根据公开题面编排，并非比赛原始附件。
+
+待解码字符串：
+bDNhcm5fdGgzX3IwcDM1
+
+任务：尝试识别编码，解码后按 picoCTF{解码结果} 形式提交。
+来源：https://blog.kuhi.to/picoctf_2019_general_skills_writeup

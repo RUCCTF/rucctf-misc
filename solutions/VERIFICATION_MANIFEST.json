@@ -1,0 +1,170 @@
+{
+  "total_attachments": 33,
+  "attachments": [
+    {
+      "path": "labs/01_encoding_basics/01_ascii_hex/ascii.txt",
+      "bytes": 42,
+      "sha256": "1867e0d10bb9b98dd8e0f2d5c68180fcbab5bd481db98deb94ee3a7570bd497c"
+    },
+    {
+      "path": "labs/01_encoding_basics/02_bases_picoctf/题面_整理.txt",
+      "bytes": 308,
+      "sha256": "5bbbeab280a6e4615edf6751cb513db9425d0a2823fbb669b33e7012b870f778"
+    },
+    {
+      "path": "labs/01_encoding_basics/03_url_encode/url.txt",
+      "bytes": 75,
+      "sha256": "705c6d93b289a5f85be9d985eb18a7d686ee7b4639fd284adce69ac590c949c1"
+    },
+    {
+      "path": "labs/01_encoding_basics/04_checkin_buuctf/CheckIn.txt",
+      "bytes": 40,
+      "sha256": "3157185d14cb232da54017362786e6e12540062b8e03dbe0d41dd68811e40463"
+    },
+    {
+      "path": "labs/01_encoding_basics/05_easyencode_cyberchef/easyencode.txt",
+      "bytes": 116,
+      "sha256": "f0158d0c36bcf05699176dc460aaa30973c93075bbb52c1e9a296bd9c0444279"
+    },
+    {
+      "path": "labs/02_encoding_extended/01_b64_custom_table_buuctf/attachment.txt",
+      "bytes": 168,
+      "sha256": "87d8c0f355100c146e4344f115aafd1baad215a1f3ae38e9c3a1535300e451b3"
+    },
+    {
+      "path": "labs/02_encoding_extended/02_b64_stego/b64steg.txt",
+      "bytes": 7093,
+      "sha256": "a18b78e2f5573ca628e22c9332ac485a299047c667777db5b58a160354c0161f"
+    },
+    {
+      "path": "labs/02_encoding_extended/03_qr_625bits_xctf/qrcode.txt",
+      "bytes": 625,
+      "sha256": "a76c1fbbcf8051670c5ffea89205ad7f171c38ddfe15d3c5c9505f15db8b3d6f"
+    },
+    {
+      "path": "labs/02_encoding_extended/04_qr_datauri_buuctf/N种方法解决.zip",
+      "bytes": 2796,
+      "sha256": "2e730327f95001e73bd16bb1480e364618173c5a239f33be0445dd4c6cd5a988"
+    },
+    {
+      "path": "labs/02_encoding_extended/05_jsfuck_and_ook/Shellcode.txt",
+      "bytes": 82398,
+      "sha256": "f26f3e980109ea0f4c134c50e78008d5b417f4e32ee364958adc6001ad16fe96"
+    },
+    {
+      "path": "labs/02_encoding_extended/05_jsfuck_and_ook/ook_example.txt",
+      "bytes": 445,
+      "sha256": "dffecd1ce7a389c1974e8daee225dfe3df63b5e5c77faf2b60fd0ac7f3eb88a7"
+    },
+    {
+      "path": "labs/02_encoding_extended/05_jsfuck_and_ook/short_ook_example.txt",
+      "bytes": 405,
+      "sha256": "be5023ccbd0b5985964128354c093196368413724f3b392173f927ce6c671ab6"
+    },
+    {
+      "path": "labs/02_encoding_extended/05_jsfuck_and_ook/txt.txt",
+      "bytes": 10308,
+      "sha256": "de3e54ecdbfde0b5873a54d2f291bd5388ae4d8bce761300c135bfd4831a5c2c"
+    },
+    {
+      "path": "labs/03_file_format_and_magic/01_extensions_picoctf/flag.txt",
+      "bytes": 9984,
+      "sha256": "8784a61cd4edcd41f6e732c1aebb060a27e73e267ada812fe0ee72a408e96b55"
+    },
+    {
+      "path": "labs/03_file_format_and_magic/02_first_grep_picoctf/file",
+      "bytes": 14551,
+      "sha256": "7a640675d62238a98d48c34b5fae97a2d660bb6c8d7ccdf6f596fc39e2ef85d3"
+    },
+    {
+      "path": "labs/03_file_format_and_magic/03_wuzhen_jpg_tail_buuctf/乌镇峰会种图.jpg",
+      "bytes": 20963,
+      "sha256": "f8337cbe65266a77cfd0dc5862435d2b4bcf641aa9c3771d576753c599a7414e"
+    },
+    {
+      "path": "labs/03_file_format_and_magic/04_glory_garden_picoctf/garden.jpg",
+      "bytes": 2295192,
+      "sha256": "04a0baf6e6f63fa081fe053e1badcf9a64f5372bfdc7ff09107ed91978518338"
+    },
+    {
+      "path": "labs/03_file_format_and_magic/05_helloctf_bin/helloctf.bin",
+      "bytes": 312,
+      "sha256": "2dc885b803715d478a467f6757fb6919fb0013d2c2b8623314d12f299fd8886e"
+    },
+    {
+      "path": "labs/04_zip_analysis_and_attacks/01_zip_pseudo_encryption/pseudo_both_flags.zip",
+      "bytes": 151,
+      "sha256": "08c31e600e5862a5428acfd57a5d6c3e38a01d9341ab2d5113b9c02cf1cc994a"
+    },
+    {
+      "path": "labs/04_zip_analysis_and_attacks/01_zip_pseudo_encryption/pseudo_dir_only.zip",
+      "bytes": 149,
+      "sha256": "1a942434d3df0d527cb3a44846596c7e4351dbaeeeeef5c17574af44d171c43c"
+    },
+    {
+      "path": "labs/04_zip_analysis_and_attacks/02_bank_card_bruteforce/flag.zip",
+      "bytes": 197,
+      "sha256": "9038f3130c396efdace1b7aebf6078175dc4128e0fffcae4fb6c0eb517f50805"
+    },
+    {
+      "path": "labs/04_zip_analysis_and_attacks/02_bank_card_bruteforce/银行卡里的秘密.pcapng",
+      "bytes": 2084,
+      "sha256": "ea17f9c85bc827a1494c40d2ec0b0c8d5033b69210de9222303b4b4047e46eff"
+    },
+    {
+      "path": "labs/04_zip_analysis_and_attacks/03_zippy_mask_attack/zippy.zip",
+      "bytes": 461,
+      "sha256": "60010fc188e5d1dd92376978081fa4137e0a33dec2364d9692ea3ad8a9100f55"
+    },
+    {
+      "path": "labs/04_zip_analysis_and_attacks/04_custom_charset_dict/你需要一个字典.zip",
+      "bytes": 376,
+      "sha256": "cb49d2294b3b2a034674b7e95837fa2f0b86eff086c47b7ae1b6248dc7dea073"
+    },
+    {
+      "path": "labs/04_zip_analysis_and_attacks/05_crc32_collision/108.zip",
+      "bytes": 1159,
+      "sha256": "88f4466563aa54301234dd5e394c9433d9e26e0656fe8f0459c34baee5e57459"
+    },
+    {
+      "path": "labs/04_zip_analysis_and_attacks/05_crc32_collision/3.zip",
+      "bytes": 3800,
+      "sha256": "7711e7da1ad02aa677032a0f661d136440be63afe44f41441aada2e2ad7f4a8c"
+    },
+    {
+      "path": "labs/04_zip_analysis_and_attacks/06_plaintext_archpr_tetris/Tetris.java",
+      "bytes": 8304,
+      "sha256": "530f9c4c63886a611ecbb0542f9a07fd5f0496ace8872f5bd82b896c0bb0f1e0"
+    },
+    {
+      "path": "labs/04_zip_analysis_and_attacks/06_plaintext_archpr_tetris/ex.zip",
+      "bytes": 5954,
+      "sha256": "57e5fcfa8f0dc62ca7e3039a99fbba8f66b54450955f56c3aa703a88748dfba6"
+    },
+    {
+      "path": "labs/04_zip_analysis_and_attacks/07_plaintext_bkcrack_store/store_kpa.zip",
+      "bytes": 2543,
+      "sha256": "bf3e03f1d0f00622bf5870eed3d5d47fea5d499474e7ea8b445d3094cf57cb5d"
+    },
+    {
+      "path": "labs/05_rar_analysis_and_attacks/01_rar4_structure_sample/RAR课堂样本.rar",
+      "bytes": 110,
+      "sha256": "599ad9b063eb7d192ad1ee4df654cec1fee515c0b0c7b89bb6a7721890da79d9"
+    },
+    {
+      "path": "labs/05_rar_analysis_and_attacks/02_rar4_header_repair/rar4_hidden_file.rar",
+      "bytes": 110,
+      "sha256": "da207849b62ba849bb98da49e45cc98115adf530816067563783dc6b0b4dff07"
+    },
+    {
+      "path": "labs/05_rar_analysis_and_attacks/03_rar4_pseudo_encryption/rar4_pseudo_archive_flag.rar",
+      "bytes": 110,
+      "sha256": "89c03686d54a9b6149a0cf62fb3139ca5a4d050790c414390d910913c47e4118"
+    },
+    {
+      "path": "labs/05_rar_analysis_and_attacks/03_rar4_pseudo_encryption/rar4_pseudo_file_flag.rar",
+      "bytes": 110,
+      "sha256": "054c7964e1091af6a9dc27f0d71cc4b3de4bd7a80659823f732e345fd4e3aec9"
+    }
+  ]
+}
